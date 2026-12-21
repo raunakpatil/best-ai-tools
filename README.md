@@ -147,6 +147,7 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 | 21 | [**Sider**](https://raunakpatil.com/ai-tools/tool/sider) | A sidebar assistant for reading, writing and chatting with several models at once. | Free plan | [↗](https://sider.ai) |
 | 22 | [**TypingMind**](https://raunakpatil.com/ai-tools/tool/typingmind) | A polished chat app for your own API keys, bought once, used with any model. | Paid | [↗](https://www.typingmind.com) |
 | 23 | [**Msty**](https://raunakpatil.com/ai-tools/tool/msty) | A desktop app to chat with local and online models side by side. | Free plan | [↗](https://msty.app) |
+| - | [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | - |
 
 <details><summary>Also popular in Chat & Assistants</summary>
 
