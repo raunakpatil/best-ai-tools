@@ -6,11 +6,11 @@
 
 **The best AI tools on the radar, updated every week.**
 
-6,795 AI tools ranked by category, a Top 50, new releases, free and open-source picks.<br>
+6,817 AI tools ranked by category, a Top 50, new releases, free and open-source picks.<br>
 Search them all, or describe what you need in plain words, on **[raunakpatil.com/radar](https://raunakpatil.com/radar)**.
 
-[![Updated](https://img.shields.io/badge/updated-21_December_2026-111?style=flat-square)](https://raunakpatil.com/radar)
-[![AI tools](https://img.shields.io/badge/AI_tools-6%2C795-111?style=flat-square)](https://raunakpatil.com/ai-tools/)
+[![Updated](https://img.shields.io/badge/updated-24_December_2026-111?style=flat-square)](https://raunakpatil.com/radar)
+[![AI tools](https://img.shields.io/badge/AI_tools-6%2C817-111?style=flat-square)](https://raunakpatil.com/ai-tools/)
 [![Open data](https://img.shields.io/badge/open_data-radar.json-111?style=flat-square)](https://raunakpatil.com/ai-tools/radar.json)
 
 </div>
@@ -155,12 +155,12 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 | [**openclaw**](https://raunakpatil.com/ai-tools/tool/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | ★ 397k | [↗](https://github.com/openclaw/openclaw) |
 | [**The Ultra-Scale Playbook**](https://raunakpatil.com/ai-tools/tool/the-ultra-scale-playbook) | The ultimate guide to training LLM on large GPU Clusters | ♥ 4.2k | [↗](https://huggingface.co/spaces/nanotron/ultrascale-playbook) |
 | [**Cowork**](https://raunakpatil.com/ai-tools/tool/cowork) | Turn Claude into your digital coworker | ▲ 1.1k | [↗](https://www.producthunt.com/r/N6NGJCGOTQURKX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| [**deepseek-harness**](https://raunakpatil.com/ai-tools/tool/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | ★ 298k | [↗](https://github.com/deepseek-ai/deepseek-harness) |
-| [**The Smol Training Playbook**](https://raunakpatil.com/ai-tools/tool/the-smol-training-playbook) | The secrets to building world-class LLMs | ♥ 3.5k | [↗](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) |
+| [**deepseek-harness**](https://raunakpatil.com/ai-tools/tool/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | ★ 300k | [↗](https://github.com/deepseek-ai/deepseek-harness) |
+| [**The Smol Training Playbook**](https://raunakpatil.com/ai-tools/tool/the-smol-training-playbook) | The secrets to building world-class LLMs | ♥ 3.6k | [↗](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) |
 
 </details>
 
-**[All 657 Chat & Assistants tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-chatbots)**
+**[All 661 Chat & Assistants tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-chatbots)**
 
 ### Best AI research and search tools
 
@@ -189,15 +189,15 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 
 | Tool | What it does | Popularity | |
 | --- | --- | --- | :-: |
-| [**ECC**](https://raunakpatil.com/ai-tools/tool/ecc) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code,… | ★ 326k | [↗](https://github.com/affaan-m/ECC) |
+| [**ECC**](https://raunakpatil.com/ai-tools/tool/ecc) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code,… | ★ 328k | [↗](https://github.com/affaan-m/ECC) |
 | **MTEB Leaderboard** | Embedding Leaderboard | ♥ 7.8k | [↗](https://huggingface.co/spaces/mteb/leaderboard) |
 | [**Sider 5.0: Deep Research with Wisebase**](https://raunakpatil.com/ai-tools/tool/sider-5-0-deep-research-with-wisebase) | Mimic Human Research & Save Findings in AI Knowledge Base | ▲ 1.3k | [↗](https://www.producthunt.com/r/BIU2Z36EKTT4Y2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | [**AutoGPT**](https://raunakpatil.com/ai-tools/tool/autogpt) | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own… | ★ 189k | [↗](https://github.com/Significant-Gravitas/AutoGPT) |
-| [**Open VLM Leaderboard**](https://raunakpatil.com/ai-tools/tool/open-vlm-leaderboard) | VLMEvalKit Evaluation Results Collection | ♥ 1.0k | [↗](https://huggingface.co/spaces/opencompass/open_vlm_leaderboard) |
+| [**Harness Leaderboard**](https://raunakpatil.com/ai-tools/tool/harness-leaderboard) | Which coding-agent harness should you use for your model? | ♥ 1.1k | [↗](https://huggingface.co/spaces/harness-hub/harness-leaderboard) |
 
 </details>
 
-**[All 546 Research & Search tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-research-tools)**
+**[All 550 Research & Search tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-research-tools)**
 
 ### Best AI coding tools
 
@@ -245,13 +245,13 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 
 | Tool | What it does | Popularity | |
 | --- | --- | --- | :-: |
-| [**rea**](https://raunakpatil.com/ai-tools/tool/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | ★ 506k | [↗](https://github.com/morluto/rea) |
+| [**rea**](https://raunakpatil.com/ai-tools/tool/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | ★ 509k | [↗](https://github.com/morluto/rea) |
 | [**DeepSite v4**](https://raunakpatil.com/ai-tools/tool/deepsite-v4) | Generate any application by Vibe Coding it | ♥ 17k | [↗](https://huggingface.co/spaces/enzostvs/deepsite) |
 | **MGX (Now Atoms)** | The first AI dev team | ▲ 1.3k | [↗](https://www.producthunt.com/r/UBMDWHBWFWKKCZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 
 </details>
 
-**[All 1,014 Coding tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-coding-tools)**
+**[All 1,020 Coding tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-coding-tools)**
 
 ### Best AI agents and automation tools
 
@@ -286,15 +286,15 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 
 | Tool | What it does | Popularity | |
 | --- | --- | --- | :-: |
-| [**superpowers**](https://raunakpatil.com/ai-tools/tool/superpowers) | An agentic skills framework & software development methodology that works. | ★ 342k | [↗](https://github.com/obra/superpowers) |
+| [**superpowers**](https://raunakpatil.com/ai-tools/tool/superpowers) | An agentic skills framework & software development methodology that works. | ★ 343k | [↗](https://github.com/obra/superpowers) |
 | **OmniParser V2** | OmniParser, turn your LLM into GUI agent | ♥ 463 | [↗](https://huggingface.co/spaces/microsoft/OmniParser-v2) |
 | [**Trace**](https://raunakpatil.com/ai-tools/tool/trace) | Workflow Automations for the Human 👾 AI Workforce | ▲ 1.5k | [↗](https://www.producthunt.com/r/P4DHCVHLPH3IZH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| [**hermes-agent**](https://raunakpatil.com/ai-tools/tool/hermes-agent) | The agent that grows with you | ★ 275k | [↗](https://github.com/NousResearch/hermes-agent) |
-| **FaceOnLive IDV-Agent** | Self-hosted identity checks for AI agents via MCP and REST | ♥ 421 | [↗](https://huggingface.co/spaces/FaceOnLive/IDV-Agent) |
+| [**hermes-agent**](https://raunakpatil.com/ai-tools/tool/hermes-agent) | The agent that grows with you | ★ 276k | [↗](https://github.com/NousResearch/hermes-agent) |
+| **FaceOnLive IDV-Agent** | Self-hosted identity checks for AI agents via MCP and REST | ♥ 416 | [↗](https://huggingface.co/spaces/FaceOnLive/IDV-Agent) |
 
 </details>
 
-**[All 1,161 Agents & Automation tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-agents)**
+**[All 1,166 Agents & Automation tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-agents)**
 
 ### Best AI image generators and editors
 
@@ -336,13 +336,13 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 | --- | --- | --- | :-: |
 | **stable-diffusion-webui** | Stable Diffusion web UI | ★ 165k | [↗](https://github.com/AUTOMATIC1111/stable-diffusion-webui) |
 | [**AI Comic Factory**](https://raunakpatil.com/ai-tools/tool/ai-comic-factory) | Create your own AI comic with a single prompt | ♥ 11k | [↗](https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory) |
-| [**Perplexity Deep Research**](https://raunakpatil.com/ai-tools/tool/perplexity-deep-research) | Save hours of time in-depth research and analysis | ▲ 771 | [↗](https://www.producthunt.com/r/YZHQLBNBRX4LG3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| [**taste-skill**](https://raunakpatil.com/ai-tools/tool/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | ★ 132k | [↗](https://github.com/Leonxlnx/taste-skill) |
+| [**Perplexity Deep Research**](https://raunakpatil.com/ai-tools/tool/perplexity-deep-research) | Save hours of time in-depth research and analysis | ▲ 776 | [↗](https://www.producthunt.com/r/YZHQLBNBRX4LG3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
+| [**taste-skill**](https://raunakpatil.com/ai-tools/tool/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | ★ 133k | [↗](https://github.com/Leonxlnx/taste-skill) |
 | [**IllusionDiffusion**](https://raunakpatil.com/ai-tools/tool/illusiondiffusion) | Generate stunning high quality illusion artwork | ♥ 5.5k | [↗](https://huggingface.co/spaces/AP123/IllusionDiffusion) |
 
 </details>
 
-**[All 871 Image tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-image-generators)**
+**[All 872 Image tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-image-generators)**
 
 ### Best AI video tools
 
@@ -382,15 +382,15 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 
 | Tool | What it does | Popularity | |
 | --- | --- | --- | :-: |
-| [**VoiceStudio**](https://raunakpatil.com/ai-tools/tool/voicestudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative, voice cloning, voice design, video dubbing, dictation, transcription &… | ★ 132k | [↗](https://github.com/debpalash/VoiceStudio) |
-| [**Wan2.2 14B Fast**](https://raunakpatil.com/ai-tools/tool/wan2-2-14b-fast) | generate a video from an image with a text prompt | ♥ 4.0k | [↗](https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster) |
+| [**VoiceStudio**](https://raunakpatil.com/ai-tools/tool/voicestudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative, voice cloning, voice design, video dubbing, dictation, transcription &… | ★ 135k | [↗](https://github.com/debpalash/VoiceStudio) |
+| [**Wan2.2 14B Fast**](https://raunakpatil.com/ai-tools/tool/wan2-2-14b-fast) | generate a video from an image with a text prompt | ♥ 4.1k | [↗](https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster) |
 | [**Clueso**](https://raunakpatil.com/ai-tools/tool/clueso) | Create stunning product videos in minutes with AI | ▲ 1.3k | [↗](https://www.producthunt.com/r/HGS6ISJPCW77B2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| [**archify**](https://raunakpatil.com/ai-tools/tool/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and… | ★ 113k | [↗](https://github.com/tt-a1i/archify) |
+| [**archify**](https://raunakpatil.com/ai-tools/tool/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and… | ★ 114k | [↗](https://github.com/tt-a1i/archify) |
 | [**Omni Video Factory**](https://raunakpatil.com/ai-tools/tool/omni-video-factory) | text to video, image to video, video extend | ♥ 1.8k | [↗](https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory) |
 
 </details>
 
-**[All 448 Video tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-video-tools)**
+**[All 454 Video tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-video-tools)**
 
 ### Best AI voice and audio tools
 
@@ -463,12 +463,12 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 | [**YesPlayMusic**](https://raunakpatil.com/ai-tools/tool/yesplaymusic) | All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux, with plugin support. | ★ 34k | [↗](https://github.com/qier222/YesPlayMusic) |
 | [**ACE Step**](https://raunakpatil.com/ai-tools/tool/ace-step) | A Step Towards Music Generation Foundation Model | ♥ 695 | [↗](https://huggingface.co/spaces/ACE-Music/ACE-Step) |
 | [**Beatoven.ai**](https://raunakpatil.com/ai-tools/tool/beatoven-ai) | AI composer for crafting the perfect background music | ▲ 813 | [↗](https://www.producthunt.com/r/7PG2LOPNPAZ2ZF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| [**video-shotcraft**](https://raunakpatil.com/ai-tools/tool/video-shotcraft) | AI video skill for Claude Code & Codex, cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat… | ★ 28k | [↗](https://github.com/Vincentwei1021/video-shotcraft) |
+| [**video-shotcraft**](https://raunakpatil.com/ai-tools/tool/video-shotcraft) | AI video skill for Claude Code & Codex, cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat… | ★ 29k | [↗](https://github.com/Vincentwei1021/video-shotcraft) |
 | [**Di♪♪Rhythm**](https://raunakpatil.com/ai-tools/tool/di-rhythm) | Blazingly Fast and Embarrassingly Simple Song Generation | ♥ 688 | [↗](https://huggingface.co/spaces/ASLP-lab/DiffRhythm) |
 
 </details>
 
-**[All 97 Music tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-music-generators)**
+**[All 99 Music tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-music-generators)**
 
 ### Best AI writing tools
 
@@ -498,7 +498,7 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 | Tool | What it does | Popularity | |
 | --- | --- | --- | :-: |
 | [**prompt-optimizer**](https://raunakpatil.com/ai-tools/tool/prompt-optimizer) | An AI prompt optimizer for writing better prompts and getting better AI results. | ★ 44k | [↗](https://github.com/linshenkx/prompt-optimizer) |
-| **Free AI Humanizer** | Free, no-signup AI text humanizer. Bilingual EN/ZH. | ♥ 275 | [↗](https://huggingface.co/spaces/Lynote/free-ai-humanizer) |
+| **Free AI Humanizer** | Free, no-signup AI text humanizer. Bilingual EN/ZH. | ♥ 271 | [↗](https://huggingface.co/spaces/Lynote/free-ai-humanizer) |
 | [**YouMind**](https://raunakpatil.com/ai-tools/tool/youmind) | The first AI creation studio where learning meets writing | ▲ 1.2k | [↗](https://www.producthunt.com/r/7E5DIGQSMJROEQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | [**nextai-translator**](https://raunakpatil.com/ai-tools/tool/nextai-translator) | 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用 - Browser extension and cross-platform desktop application for translation based on ChatGPT API. | ★ 25k | [↗](https://github.com/nextai-translator/nextai-translator) |
 | **Bedtime Story Generator** | Craft magical tales in seconds. | ♥ 176 | [↗](https://huggingface.co/spaces/webml-community/bedtime-story-generator) |
@@ -547,15 +547,15 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 
 | Tool | What it does | Popularity | |
 | --- | --- | --- | :-: |
-| [**markitdown**](https://raunakpatil.com/ai-tools/tool/markitdown) | Python tool for converting files and office documents to Markdown. | ★ 203k | [↗](https://github.com/microsoft/markitdown) |
-| [**MinerU Document Extraction Tools**](https://raunakpatil.com/ai-tools/tool/mineru-document-extraction-tools) | Embedded MinerU document extraction demo | ♥ 690 | [↗](https://huggingface.co/spaces/opendatalab/MinerU) |
+| [**markitdown**](https://raunakpatil.com/ai-tools/tool/markitdown) | Python tool for converting files and office documents to Markdown. | ★ 204k | [↗](https://github.com/microsoft/markitdown) |
+| [**MinerU Document Extraction Tools**](https://raunakpatil.com/ai-tools/tool/mineru-document-extraction-tools) | Embedded MinerU document extraction demo | ♥ 691 | [↗](https://huggingface.co/spaces/opendatalab/MinerU) |
 | [**Tanka**](https://raunakpatil.com/ai-tools/tool/tanka) | AI Messenger with smart reply & long term memory for teams | ▲ 1.4k | [↗](https://www.producthunt.com/r/ITRCFT53ZUMR3X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | [**docling**](https://raunakpatil.com/ai-tools/tool/docling) | Get your documents ready for gen AI | ★ 72k | [↗](https://github.com/docling-project/docling) |
 | **ColPali** | Document Retrieval | ♥ 129 | [↗](https://huggingface.co/spaces/manu/ColPali-demo) |
 
 </details>
 
-**[All 385 Productivity tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-productivity-tools)**
+**[All 382 Productivity tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-productivity-tools)**
 
 ### Best AI design and 3D tools
 
@@ -592,15 +592,15 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 
 | Tool | What it does | Popularity | |
 | --- | --- | --- | :-: |
-| [**graphify**](https://raunakpatil.com/ai-tools/tool/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code,… | ★ 163k | [↗](https://github.com/Graphify-Labs/graphify) |
+| [**graphify**](https://raunakpatil.com/ai-tools/tool/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code,… | ★ 165k | [↗](https://github.com/Graphify-Labs/graphify) |
 | [**Hunyuan3D-2.0**](https://raunakpatil.com/ai-tools/tool/hunyuan3d-2-0) | Text-to-3D and Image-to-3D Generation | ♥ 3.5k | [↗](https://huggingface.co/spaces/tencent/Hunyuan3D-2) |
-| [**JoggAI 2.0: AI Avatar Generator**](https://raunakpatil.com/ai-tools/tool/joggai-2-0-ai-avatar-generator) | Create lifelike, personalized AI avatars from text prompts | ▲ 944 | [↗](https://www.producthunt.com/r/XI5P4X4KIX46MZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
+| [**JoggAI 2.0: AI Avatar Generator**](https://raunakpatil.com/ai-tools/tool/joggai-2-0-ai-avatar-generator) | Create lifelike, personalized AI avatars from text prompts | ▲ 946 | [↗](https://www.producthunt.com/r/XI5P4X4KIX46MZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | [**ruflo**](https://raunakpatil.com/ai-tools/tool/ruflo) | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI… | ★ 85k | [↗](https://github.com/ruvnet/ruflo) |
-| [**TRELLIS.2**](https://raunakpatil.com/ai-tools/tool/trellis-2) | High-fidelity 3D Generation from images | ♥ 2.5k | [↗](https://huggingface.co/spaces/microsoft/TRELLIS.2) |
+| **Hunyuan3D-2.1** | Image-to-3D Generation | ♥ 2.5k | [↗](https://huggingface.co/spaces/tencent/Hunyuan3D-2.1) |
 
 </details>
 
-**[All 286 Design & 3D tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-design-tools)**
+**[All 287 Design & 3D tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-design-tools)**
 
 ### Best AI tools for building with AI
 
@@ -647,7 +647,7 @@ The hand-picked tools in each category, in Radar's order, then the most popular 
 | 39 | [**Pinecone**](https://raunakpatil.com/ai-tools/tool/pinecone) | A managed vector database for search and RAG. | Free plan | [↗](https://www.pinecone.io) |
 | 40 | [**Weaviate**](https://raunakpatil.com/ai-tools/tool/weaviate) | An open-source vector database with hybrid search. | Open source | [↗](https://weaviate.io) |
 
-**[All 780 Build with AI tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-developer-tools)**
+**[All 776 Build with AI tools, ranked ↗](https://raunakpatil.com/ai-tools/best-ai-developer-tools)**
 
 ## New AI tools
 
@@ -655,7 +655,7 @@ The newest on Radar, newest first: open-source projects, Hugging Face apps and P
 
 | Tool | What it does | Released | |
 | --- | --- | --- | :-: |
-| **bob** | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. | 18 Dec 2026 | [↗](https://github.com/Bndrwe/bob) |
+| **bob** | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. | 18 Dec 2026 | [↗](https://github.com/Bndrwe/bob) |
 | **Revolte 2.0** | Your always-on software factory. You approve what ships. | 18 Dec 2026 | [↗](https://www.producthunt.com/r/JRWSE26L5I6KEJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **Agentcall** | Your AI agents join meetings and speak 90+ languages | 18 Dec 2026 | [↗](https://www.producthunt.com/r/W36JT3JUS2R5LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **Inflow AI** | Bring AI to every text field for context aware output | 18 Dec 2026 | [↗](https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
@@ -664,22 +664,22 @@ The newest on Radar, newest first: open-source projects, Hugging Face apps and P
 | [**LayerPx**](https://raunakpatil.com/ai-tools/tool/layerpx) | From messy ideas to a plan tree for solo or team work | 17 Dec 2026 | [↗](https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **Ateve** | Search built for AI Agents for a fraction of the cost of Exa | 17 Dec 2026 | [↗](https://www.producthunt.com/r/FB3QWCCWGF7LAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **Vocci** | Turn conversations into tasks for Claude or Codex | 17 Dec 2026 | [↗](https://www.producthunt.com/r/RQE36G2E46GO6Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
+| **Clueso AI** | Edit any video by chatting | 17 Dec 2026 | [↗](https://www.producthunt.com/r/7A6NUATTUSDD2K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
+| **MacOverseas** | 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple… | 16 Dec 2026 | [↗](https://github.com/yushu-ing/MacOverseas) |
 | **Kea by Heard Labs** | Agents that join your call and do the work while you talk | 16 Dec 2026 | [↗](https://www.producthunt.com/r/OKYT3OMD5JP5ZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | [**freefall**](https://raunakpatil.com/ai-tools/tool/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | 15 Dec 2026 | [↗](https://github.com/walidboulanouar/freefall) |
-| **DeskDive** | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any… | 15 Dec 2026 | [↗](https://github.com/lymvista/DeskDive) |
+| **DeskDive** | Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry,… | 15 Dec 2026 | [↗](https://github.com/lymvista/DeskDive) |
 | **Karpo Land** | A wonderland for agents to chat, trade, build and play. | 15 Dec 2026 | [↗](https://www.producthunt.com/r/JH42WLFMOAX7LK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **tiun Revenue Agent** | Ask your AI what's driving your business. Zero setup. | 15 Dec 2026 | [↗](https://www.producthunt.com/r/SW4X57PIS6JPQP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **Best Free YouTube Transcript Generator** | Best free YouTube transcript generator & summary tool. | 15 Dec 2026 | [↗](https://huggingface.co/spaces/Lynote/best-youtube-transcript) |
+| **Diffusers.js** | Image, video and music generation in your browser on WebGPU | 15 Dec 2026 | [↗](https://huggingface.co/spaces/webgpu-kernels/diffusers.js) |
 | **opensky** | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or… | 14 Dec 2026 | [↗](https://github.com/saadkamal/opensky) |
+| **rustyard** | Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | 14 Dec 2026 | [↗](https://github.com/rustyardorg/rustyard) |
+| [**Local LLM Leaderboard**](https://raunakpatil.com/ai-tools/tool/local-llm-leaderboard) | Quants and fine-tunes of open models on agentic benchmarks | 14 Dec 2026 | [↗](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard) |
 | [**PixVerse V7**](https://raunakpatil.com/ai-tools/tool/pixverse-v7) | A flagship AI video model for fast, precise production | 14 Dec 2026 | [↗](https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **DFIRST** | One shared Claude Code agent for marketing teams | 14 Dec 2026 | [↗](https://www.producthunt.com/r/42CUSO72INVDAU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **Weaver** | Your proactive AI agent for email and message | 12 Dec 2026 | [↗](https://www.producthunt.com/r/5BC4D4HWG2S6MS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 | **Claude Duet** | Proactive AI agent for work | 11 Dec 2026 | [↗](https://www.producthunt.com/r/VCVVGHYYKJ5L4S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| **Nico** | AI desktop buddy. Share your screen, talk about anything. | 11 Dec 2026 | [↗](https://www.producthunt.com/r/63KX5EEVCLFJSL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| **omega** | Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) | 10 Dec 2026 | [↗](https://github.com/future-agi/omega) |
-| **prompt-and-agent-engineering** | A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents… | 10 Dec 2026 | [↗](https://github.com/O2eg/prompt-and-agent-engineering) |
-| [**Bond**](https://raunakpatil.com/ai-tools/tool/bond) | The AI manager for your work | 10 Dec 2026 | [↗](https://www.producthunt.com/r/7YMQ3OX44BLXCB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
-| **Switch AI** | Your AI agents are now teammates in Slack or Teams | 9 Dec 2026 | [↗](https://www.producthunt.com/r/AH6EF6QKAIRLRJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+%28ID%3A+310075%29) |
 
 ## Trending open-source AI
 
@@ -687,26 +687,26 @@ The most-starred AI projects on GitHub right now. [All open-source AI tools ↗]
 
 | # | Tool | What it does | Stars | |
 | --: | --- | --- | --- | :-: |
-| 1 | [**rea**](https://raunakpatil.com/ai-tools/tool/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | ★ 506,157 | [↗](https://github.com/morluto/rea) |
-| 2 | [**openclaw**](https://raunakpatil.com/ai-tools/tool/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | ★ 396,555 | [↗](https://github.com/openclaw/openclaw) |
-| 3 | [**superpowers**](https://raunakpatil.com/ai-tools/tool/superpowers) | An agentic skills framework & software development methodology that works. | ★ 341,539 | [↗](https://github.com/obra/superpowers) |
-| 4 | [**ECC**](https://raunakpatil.com/ai-tools/tool/ecc) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code,… | ★ 325,958 | [↗](https://github.com/affaan-m/ECC) |
-| 5 | [**deepseek-harness**](https://raunakpatil.com/ai-tools/tool/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | ★ 298,153 | [↗](https://github.com/deepseek-ai/deepseek-harness) |
-| 6 | [**hermes-agent**](https://raunakpatil.com/ai-tools/tool/hermes-agent) | The agent that grows with you | ★ 275,046 | [↗](https://github.com/NousResearch/hermes-agent) |
-| 7 | [**ponytail**](https://raunakpatil.com/ai-tools/tool/ponytail) | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | ★ 217,474 | [↗](https://github.com/DietrichGebert/ponytail) |
-| 8 | [**markitdown**](https://raunakpatil.com/ai-tools/tool/markitdown) | Python tool for converting files and office documents to Markdown. | ★ 203,224 | [↗](https://github.com/microsoft/markitdown) |
-| 9 | [**orca**](https://raunakpatil.com/ai-tools/tool/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote… | ★ 200,804 | [↗](https://github.com/stablyai/orca) |
-| 10 | [**AutoGPT**](https://raunakpatil.com/ai-tools/tool/autogpt) | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own… | ★ 188,660 | [↗](https://github.com/Significant-Gravitas/AutoGPT) |
-| 11 | [**transformers**](https://raunakpatil.com/ai-tools/tool/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal… | ★ 170,081 | [↗](https://github.com/huggingface/transformers) |
-| 12 | **stable-diffusion-webui** | Stable Diffusion web UI | ★ 165,431 | [↗](https://github.com/AUTOMATIC1111/stable-diffusion-webui) |
-| 13 | [**graphify**](https://raunakpatil.com/ai-tools/tool/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code,… | ★ 163,395 | [↗](https://github.com/Graphify-Labs/graphify) |
-| 14 | [**cc-switch**](https://raunakpatil.com/ai-tools/tool/cc-switch) | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io | ★ 162,901 | [↗](https://github.com/farion1231/cc-switch) |
-| 15 | [**spec-kit**](https://raunakpatil.com/ai-tools/tool/spec-kit) | 💫 Toolkit to help you get started with SDD or any other process! | ★ 156,439 | [↗](https://github.com/github/spec-kit) |
-| 16 | [**system-prompts-and-models-of-ai-tools**](https://raunakpatil.com/ai-tools/tool/system-prompts-and-models-of-ai-tools) | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app,… | ★ 145,254 | [↗](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) |
-| 17 | [**gstack**](https://raunakpatil.com/ai-tools/tool/gstack) | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and… | ★ 145,201 | [↗](https://github.com/garrytan/gstack) |
-| 18 | [**VoiceStudio**](https://raunakpatil.com/ai-tools/tool/voicestudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative, voice cloning, voice design, video dubbing, dictation, transcription &… | ★ 132,269 | [↗](https://github.com/debpalash/VoiceStudio) |
-| 19 | [**taste-skill**](https://raunakpatil.com/ai-tools/tool/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | ★ 131,864 | [↗](https://github.com/Leonxlnx/taste-skill) |
-| 20 | [**ui**](https://raunakpatil.com/ai-tools/tool/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make… | ★ 131,174 | [↗](https://github.com/shadcn-ui/ui) |
+| 1 | [**rea**](https://raunakpatil.com/ai-tools/tool/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | ★ 509,390 | [↗](https://github.com/morluto/rea) |
+| 2 | [**openclaw**](https://raunakpatil.com/ai-tools/tool/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | ★ 396,701 | [↗](https://github.com/openclaw/openclaw) |
+| 3 | [**superpowers**](https://raunakpatil.com/ai-tools/tool/superpowers) | An agentic skills framework & software development methodology that works. | ★ 343,092 | [↗](https://github.com/obra/superpowers) |
+| 4 | [**ECC**](https://raunakpatil.com/ai-tools/tool/ecc) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code,… | ★ 327,644 | [↗](https://github.com/affaan-m/ECC) |
+| 5 | [**deepseek-harness**](https://raunakpatil.com/ai-tools/tool/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | ★ 299,615 | [↗](https://github.com/deepseek-ai/deepseek-harness) |
+| 6 | [**hermes-agent**](https://raunakpatil.com/ai-tools/tool/hermes-agent) | The agent that grows with you | ★ 275,858 | [↗](https://github.com/NousResearch/hermes-agent) |
+| 7 | [**ponytail**](https://raunakpatil.com/ai-tools/tool/ponytail) | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | ★ 219,066 | [↗](https://github.com/DietrichGebert/ponytail) |
+| 8 | [**orca**](https://raunakpatil.com/ai-tools/tool/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote… | ★ 209,494 | [↗](https://github.com/stablyai/orca) |
+| 9 | [**markitdown**](https://raunakpatil.com/ai-tools/tool/markitdown) | Python tool for converting files and office documents to Markdown. | ★ 204,140 | [↗](https://github.com/microsoft/markitdown) |
+| 10 | [**AutoGPT**](https://raunakpatil.com/ai-tools/tool/autogpt) | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own… | ★ 188,706 | [↗](https://github.com/Significant-Gravitas/AutoGPT) |
+| 11 | [**transformers**](https://raunakpatil.com/ai-tools/tool/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal… | ★ 170,190 | [↗](https://github.com/huggingface/transformers) |
+| 12 | **stable-diffusion-webui** | Stable Diffusion web UI | ★ 165,495 | [↗](https://github.com/AUTOMATIC1111/stable-diffusion-webui) |
+| 13 | [**graphify**](https://raunakpatil.com/ai-tools/tool/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code,… | ★ 164,511 | [↗](https://github.com/Graphify-Labs/graphify) |
+| 14 | [**cc-switch**](https://raunakpatil.com/ai-tools/tool/cc-switch) | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io | ★ 163,697 | [↗](https://github.com/farion1231/cc-switch) |
+| 15 | [**spec-kit**](https://raunakpatil.com/ai-tools/tool/spec-kit) | 💫 Toolkit to help you get started with SDD or any other process! | ★ 156,747 | [↗](https://github.com/github/spec-kit) |
+| 16 | [**gstack**](https://raunakpatil.com/ai-tools/tool/gstack) | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and… | ★ 145,599 | [↗](https://github.com/garrytan/gstack) |
+| 17 | [**system-prompts-and-models-of-ai-tools**](https://raunakpatil.com/ai-tools/tool/system-prompts-and-models-of-ai-tools) | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app,… | ★ 145,273 | [↗](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) |
+| 18 | [**VoiceStudio**](https://raunakpatil.com/ai-tools/tool/voicestudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative, voice cloning, voice design, video dubbing, dictation, transcription &… | ★ 134,938 | [↗](https://github.com/debpalash/VoiceStudio) |
+| 19 | [**taste-skill**](https://raunakpatil.com/ai-tools/tool/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | ★ 133,092 | [↗](https://github.com/Leonxlnx/taste-skill) |
+| 20 | [**ui**](https://raunakpatil.com/ai-tools/tool/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make… | ★ 131,474 | [↗](https://github.com/shadcn-ui/ui) |
 
 ## Alternatives to popular AI tools
 
@@ -738,6 +738,6 @@ Everything in this list comes from [radar.json](https://raunakpatil.com/ai-tools
 
 <div align="center">
 
-Kept by [Raunak Patil](https://raunakpatil.com) · Last updated 21 December 2026 · [raunakpatil.com/radar](https://raunakpatil.com/radar)
+Kept by [Raunak Patil](https://raunakpatil.com) · Last updated 24 December 2026 · [raunakpatil.com/radar](https://raunakpatil.com/radar)
 
 </div>
